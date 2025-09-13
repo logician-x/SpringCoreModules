@@ -1,0 +1,10 @@
+package com.ng.beans;
+
+import org.springframework.stereotype.Component;
+
+@Component("pservice")
+public class PaymentService {
+	
+	
+	getPaymentFee(String type, double amount)
+}

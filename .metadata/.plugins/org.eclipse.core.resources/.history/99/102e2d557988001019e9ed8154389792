@@ -1,0 +1,8 @@
+package com.ng.config;
+
+import org.springframework.context.annotation.Configuration;
+
+@Configuration("messageResource")
+public class AppConfig {
+
+}

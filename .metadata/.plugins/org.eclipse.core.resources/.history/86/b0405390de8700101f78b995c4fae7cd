@@ -1,0 +1,16 @@
+package com.ng.beans;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Qualifier;
+import org.springframework.stereotype.Component;
+
+import com.ng.service.PaymentStrategy;
+
+@Component("pservice")
+public class PaymentService {
+	
+		@Autowired
+		@Qualifier("upi")
+		private PaymentStrategy strategy;
+	
+}

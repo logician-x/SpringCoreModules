@@ -1,0 +1,19 @@
+package com.ng.config;
+
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.context.support.ResourceBundleMessageSource;
+
+@Configuration("messageSource")
+public class AppConfig {
+	
+			@Bean
+			public ResourceBundleMessageSource getMessage() {
+						
+					ResourceBundleMessageSource source = new ResourceBundleMessageSource();
+					source.addBasenames("com/ng/commons/App");
+					return source;
+				
+			}
+	
+}

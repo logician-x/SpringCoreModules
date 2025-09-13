@@ -1,0 +1,5 @@
+package com.ng.config;
+
+public class AppConfig {
+
+}

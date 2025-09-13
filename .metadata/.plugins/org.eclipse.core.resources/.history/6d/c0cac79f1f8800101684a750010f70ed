@@ -1,0 +1,16 @@
+package com.ng.beans;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Component;
+
+@Component("vehicle")
+public class Vehicle {
+			
+		@Autowired
+		private IEngine engine;
+		
+		public void journey() {
+			 engine.startEngine();
+			 
+		}
+}

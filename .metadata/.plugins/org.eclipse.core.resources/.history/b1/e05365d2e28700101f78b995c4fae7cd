@@ -1,0 +1,6 @@
+credit.base=5
+credit.percentage=2.5
+debit.base=2
+debit.percentage=1.5
+upi.base=0
+upi.percentage=1

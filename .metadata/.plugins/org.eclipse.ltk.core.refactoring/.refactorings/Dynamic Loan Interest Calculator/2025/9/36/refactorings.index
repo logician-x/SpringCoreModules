@@ -1,0 +1,5 @@
+1756810107930	Rename type 'PaymentStrategy'
+1756810120694	Rename type 'CreditCardPayment'
+1756810130458	Rename type 'PaymentService'
+1756810141261	Rename type 'UpiPayment'
+1756810222944	Rename type 'DebitCardPayment'

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;Multi_Language_Greeting_Console_App_Lab&apos; to &apos;Multi_Language_Login_Messages&apos;" description="Rename resource &apos;Multi_Language_Greeting_Console_App_Lab&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/Multi_Language_Greeting_Console_App_Lab" name="Multi_Language_Login_Messages" stamp="1756889955760" updateReferences="true"/>
+</session>

@@ -1,0 +1,12 @@
+package com.ng.beans;
+
+import com.ng.service.PaymentStrategy;
+
+public class CreditCardPayment implements PaymentStrategy {
+
+	public double calculateFee(double amount) {
+		// TODO Auto-generated method stub
+		return 0;
+	}
+
+}

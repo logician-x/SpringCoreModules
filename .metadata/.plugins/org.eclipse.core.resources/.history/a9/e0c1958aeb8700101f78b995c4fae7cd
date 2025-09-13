@@ -1,0 +1,26 @@
+package com.ng.main;
+
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+
+import com.ng.beans.CarLoan;
+import com.ng.beans.LoanService;
+import com.ng.cnfs.AppConfig;
+
+public class Main {
+
+			public static void main(String[] args) {
+						
+					try(AnnotationConfigApplicationContext ctx = new AnnotationConfigApplicationContext(AppConfig.class)){
+						
+						LoanService service = ctx.getBean(CarLoan.class);
+						System.out.println("Home Loan Interest: "+service.("home",50000, 5)); 
+						System.out.println("Car Loan Interest: "+service.calculateInterest("car",50000, 5));
+						System.out.println("Personal Loan Interest:  "+service.calculateInterest("personal",50000, 5)); 
+					}
+					catch(Exception e) {
+						e.printStackTrace();
+					}
+				
+			}
+		
+}

@@ -1,0 +1,16 @@
+package com.ng.main;
+
+public class LoginService {
+	
+		private String language;
+	
+		
+		LoginService(String language){
+			this.language = language;
+		}
+		
+		public void login(String usename,String password) {
+			
+		}
+		
+}

@@ -1,0 +1,26 @@
+package com.ng.main;
+
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+
+import com.ng.beans.EmailNotification;
+import com.ng.beans.NotificationService;
+import com.ng.cnfs.AppConfig;
+
+public class Main {
+
+			public static void main(String[] args) {
+						
+					try(AnnotationConfigApplicationContext ctx = new AnnotationConfigApplicationContext(AppConfig.class)){
+						
+						NotificationService service = ctx.getBean(NotificationService.class);
+						System.out.println("Home Loan Interest: "+service.getInterest("home",50000, 5)); 
+						System.out.println("Car Loan Interest: "+service.getInterest("car",50000, 5));
+						System.out.println("Personal Loan Interest:  "+service.getInterest("personal",50000, 5)); 
+					}
+					catch(Exception e) {
+						e.printStackTrace();
+					}
+				
+			}
+		
+}

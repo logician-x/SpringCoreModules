@@ -1,0 +1,5 @@
+package com.ng.beans;
+
+public class FactoryBean implements org.springframework.beans.factory.FactoryBean<T> {
+
+}

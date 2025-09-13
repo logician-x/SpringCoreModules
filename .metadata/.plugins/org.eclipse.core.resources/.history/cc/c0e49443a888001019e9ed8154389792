@@ -1,0 +1,28 @@
+package com.ng.main;
+
+public class CheckoutService {
+	
+		private static Product[] products = new Product[] {
+				new Product("watch",2000),
+				new Product("shirt",1200),
+				new Product("handbag",1600)
+		};
+		
+		public static void displayProducts() {
+				for(Product p : products) {
+						System.out.println("Name::"+p.name);
+						System.out.println("price::"+p.price);
+				}
+		}
+		public static  boolean login(String username,String password) {
+			 if(username.isBlank() || username==null || password.isBlank() || password==null) {
+				 	throw new IllegalArgumentException();
+			 }
+			 else if(username.equals("nagesh") && password.equals("nagesh123")) {
+				 	return true;
+			 }else {
+				 return false;
+			 }
+		}
+		
+}

@@ -1,0 +1,16 @@
+package com.ng.beans;
+
+public class DieselEngine implements IEngine {
+
+	@Override
+	public void startEngine() {
+			
+	}
+
+	@Override
+	public void stopEngine() {
+		// TODO Auto-generated method stub
+
+	}
+
+}

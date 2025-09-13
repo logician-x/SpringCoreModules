@@ -1,0 +1,19 @@
+package com.ng.beans;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.stereotype.Component;
+
+import com.ng.service.DiscountStrategy;
+
+@Component("upi")
+public class VipDiscount implements DiscountStrategy {
+	
+
+	@Override
+	public double calculateDiscount(double amount) {
+		// TODO Auto-generated method stub
+		return 0;
+	}
+
+}

@@ -1,0 +1,32 @@
+package com.ng.beans;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Qualifier;
+import org.springframework.stereotype.Component;
+
+import com.ng.service.PaymentStrategy;
+
+@Component("pservice")
+public class PaymentService {
+	
+                public double getPaymentFee(String type, double amount) {
+                		
+                		PaymentStrategy strategy;
+                		double fee;
+                		if(type.isBlank() || type==null) {
+                			throw new  IllegalArgumentException("invalid input");
+                		}
+                		switch(type.toLowerCase())
+                		{
+                			case "upi" : strategy = new UpiPayment();
+                									fee = strategy.calculateFee(amount);break;
+                			case "credit" : strategy = new CreditCardPayment();
+                								fee = strategy.calculateFee(amount);break;
+                			case "debit" : strategy = new DebitCardPayment();
+												fee = strategy.calculateFee(amount);break;
+                		}
+                		return fee;
+                }
+
+	
+}

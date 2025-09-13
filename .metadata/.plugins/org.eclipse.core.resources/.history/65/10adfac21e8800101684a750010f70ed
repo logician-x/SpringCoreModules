@@ -1,0 +1,10 @@
+package com.ng.beans;
+
+import org.springframework.stereotype.Component;
+
+@Component("vehicle")
+public class Vehicle {
+			
+		
+		
+}

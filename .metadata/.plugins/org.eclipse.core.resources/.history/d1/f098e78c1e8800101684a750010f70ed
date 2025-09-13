@@ -1,0 +1,20 @@
+package com.ng.beans;
+
+
+
+@Component("engineFactory")
+public class FactoryBean implements org.springframework.beans.factory.FactoryBean<IEngine> {
+
+	@Override
+	public IEngine getObject() throws Exception {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public Class<?> getObjectType() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

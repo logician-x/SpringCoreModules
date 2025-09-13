@@ -1,0 +1,5 @@
+package com.ng.service;
+
+public interface NotificationStrategy {
+	double calculateInterest(double principal, int years); 
+}

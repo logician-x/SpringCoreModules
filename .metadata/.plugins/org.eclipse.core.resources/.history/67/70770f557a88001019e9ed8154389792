@@ -1,0 +1,26 @@
+package com.ng.main;
+
+import java.util.Scanner;
+
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+
+import com.ng.config.AppConfig;
+
+public class I18Test {
+
+			public static void main(String[] args) {
+						
+						try(AnnotationConfigApplicationContext ctx = new AnnotationConfigApplicationContext(AppConfig.class);
+								Scanner sc = new Scanner(System.in)){
+							
+								
+							
+						}catch(Exception e) {
+							e.printStackTrace();
+						}
+						
+							
+				
+			}
+	
+}	

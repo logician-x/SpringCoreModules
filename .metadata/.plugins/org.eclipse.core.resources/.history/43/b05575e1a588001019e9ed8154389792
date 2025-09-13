@@ -1,0 +1,34 @@
+package com.ng.main;
+
+
+import java.util.Locale;
+import java.util.Scanner;
+
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+
+import com.ng.config.AppConfig;
+
+public class I18Test {
+
+			public static void main(String[] args) {
+						
+						try(AnnotationConfigApplicationContext ctx = new AnnotationConfigApplicationContext(AppConfig.class);
+								Scanner sc = new Scanner(System.in)){
+								
+								System.out.println("enter the language code::");
+								String lcode = sc.next();
+								System.out.println("enter the country code::");
+								String country_code = sc.next();
+								
+							   Locale local = new Locale(lcode,country_code);
+							   
+							 
+						}catch(Exception e) {
+							e.printStackTrace();
+						}
+						
+							
+				
+			}
+	
+}	

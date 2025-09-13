@@ -1,0 +1,23 @@
+package com.ng.beans;
+
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.stereotype.Component;
+
+import com.ng.service.LoanStrategy;
+
+@Component("home")
+public class HomeLoan implements LoanStrategy {
+
+
+	@Value("${payment.credit.base}")
+	private Integer base;
+	
+	@Value("${payment.credit.percentage}")
+	private Double percentage;
+	
+	public double calculateFee(double amount) {
+		
+		return (amount*percentage)/100+base;
+	}
+
+}

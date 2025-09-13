@@ -1,0 +1,16 @@
+package com.ng.beans;
+
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.stereotype.Component;
+
+import com.ng.service.LoanStrategy;
+@Component("debit")
+public class CarLoan implements LoanStrategy {
+
+		@Override
+	public double calculateInterest(double principal, int years) {
+		// TODO Auto-generated method stub
+		return 0;
+	}
+
+}
